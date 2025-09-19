@@ -1,0 +1,1941 @@
+@font-face {
+    font-family: "House_MD";
+    src: url('fonts/housem_d_.ttf');
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@media (min-width: 320px) {
+    body{
+        background-color: #142035;
+        font-family: Helvetica, sans-serif;
+    }
+
+    .fade{
+        opacity: 0;
+        transition: 1s;
+    }
+
+    .fade.show{
+        opacity: 1;
+    }
+
+    .navbar_container{
+        display: flex;
+        justify-content: center;
+        padding: 2em;
+        background-color: #223755;
+    }
+
+    .navbar_container figure img{
+        width: 200px;
+        height: auto;
+    }
+
+    .seccion01_container figure img{
+        width: 100%;
+        height: auto;
+        position: relative;
+        display: inline-block;
+    }
+    
+
+    .seccion02_container{
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        padding: 5px;
+    }
+
+    .seccion02_container h2{
+        color: white;
+        padding: 15px;
+        font-family: 'House_MD';
+    }
+
+    .temporadas_container{
+        display: flex;
+        justify-content: space-around;
+    }
+
+    .column_01{
+        flex: 1;
+        text-align: center;
+
+    }
+
+    .column_01 ul {
+        padding: 5px;
+    }
+
+    .column_01 ul li{
+        list-style: none;
+        padding: 10px;
+        border: solid 1px;
+        color: white;
+        text-decoration: none;
+    }
+
+    .column_01 ul li a{
+        font-weight: bold;
+        text-decoration: none;
+        color: white;
+    }
+
+    .column_02{
+        flex: 2;
+    }
+
+    .column_02 img{
+        width: 225px;
+        height: auto;
+    }
+
+    .column_02 h3 {
+        color: white;
+        font-size: 1em;
+        text-align: center;
+        padding: 1px;
+    }
+
+    .column_03{
+        flex: 3;
+        text-align: center;
+    }
+
+    .column_03 ul {
+        padding: 5px;
+    }
+    .column_03 ul li{
+        position: relative;
+        list-style: none;
+        padding: 10px;
+        border: solid 1px;
+        color: white;
+        text-decoration: none;
+        
+    }
+
+    .column_03 ul li a{
+        font-weight: bold;
+        text-decoration: none;
+        color: white;
+    }
+
+    .seccion02_container #temporada_01{
+        display: none;
+    }
+
+    .seccion02_container #temporada_01:target{
+        display: block;
+    }
+
+    #temporada_01{
+        padding: 20px;
+        text-align: center;
+    }
+
+    #temporada_01 h3 {
+        text-decoration: none;
+        color: white;
+        padding: 15px;
+    }
+
+    #temporada_01 img{
+        width: 280px;
+        height: auto;
+    }
+
+
+    #temporada_01 p{
+        display: block;
+        text-align: start;
+        color: white;
+        font-size: 1em;
+        padding: 5px;
+        width: 18em;
+    }
+
+    .seccion02_container #temporada_02{
+        display: none;
+    }
+
+    .seccion02_container #temporada_02:target{
+        display: block;
+    }
+
+    #temporada_02{
+        padding: 20px;
+        text-align: center;
+    }
+
+    #temporada_02 h3 {
+        text-decoration: none;
+        color: white;
+        padding: 15px;
+    }
+
+    #temporada_02 img{
+        width: 280px;
+        height: auto;
+    }
+
+    #temporada_02 p{
+        display: block;
+        text-align: start;
+        color: white;
+        font-size: 1em;
+        padding: 5px;
+        width: 18em;
+    }
+
+    .seccion02_container #temporada_03{
+        display: none;
+    }
+
+    .seccion02_container #temporada_03:target{
+        display: block;
+    }
+
+    #temporada_03{
+        padding: 20px;
+        text-align: center;
+    }
+
+    #temporada_03 h3 {
+        text-decoration: none;
+        color: white;
+        padding: 15px;
+    }
+
+    #temporada_03 img{
+        width: 280px;
+        height: auto;
+    }
+
+    #temporada_03 p{
+        display: block;
+        text-align: start;
+        color: white;
+        font-size: 1em;
+        padding: 5px;
+        width: 18em;
+    }
+
+    .seccion02_container #temporada_04{
+        display: none;
+    }
+
+    .seccion02_container #temporada_04:target{
+        display: block;
+    }
+
+    #temporada_04{
+        padding: 20px;
+        text-align: center;
+    }
+
+    #temporada_04 h3 {
+        text-decoration: none;
+        color: white;
+        padding: 15px;
+    }
+
+    #temporada_04 img{
+        width: 280px;
+        height: auto;
+    }
+
+    #temporada_04 p{
+        display: block;
+        text-align: start;
+        color: white;
+        font-size: 1em;
+        padding: 5px;
+        width: 18em;
+    }
+
+    .seccion02_container #temporada_05{
+        display: none;
+    }
+
+    .seccion02_container #temporada_05:target{
+        display: block;
+    }
+
+    #temporada_05{
+        padding: 20px;
+        text-align: center;
+    }
+
+    #temporada_05 h3 {
+        text-decoration: none;
+        color: white;
+        padding: 15px;
+    }
+
+    #temporada_05 img{
+        width: 280px;
+        height: auto;
+    }
+
+    #temporada_05 p{
+        display: block;
+        text-align: start;
+        color: white;
+        font-size: 1em;
+        padding: 5px;
+        width: 18em;
+    }
+    
+    .seccion02_container #temporada_06{
+        display: none;
+    }
+
+    .seccion02_container #temporada_06:target{
+        display: block;
+    }
+
+    #temporada_06{
+        padding: 20px;
+        text-align: center;
+    }
+
+    #temporada_06 h3 {
+        text-decoration: none;
+        color: white;
+        padding: 15px;
+    }
+
+    #temporada_06 img{
+        width: 280px;
+        height: auto;
+    }
+
+    #temporada_06 p{
+        display: block;
+        text-align: start;
+        color: white;
+        font-size: 1em;
+        padding: 5px;
+        width: 18em;
+    }
+
+    .seccion02_container #temporada_07{
+        display: none;
+    }
+
+    .seccion02_container #temporada_07:target{
+        display: block;
+    }
+
+    #temporada_07{
+        padding: 20px;
+        text-align: center;
+    }
+
+    #temporada_07 h3 {
+        text-decoration: none;
+        color: white;
+        padding: 15px;
+    }
+
+    #temporada_07 img{
+        width: 280px;
+        height: auto;
+    }
+
+    #temporada_07 p{
+        display: block;
+        text-align: start;
+        color: white;
+        font-size: 1em;
+        padding: 5px;
+        width: 18em;
+    }
+
+    .seccion02_container #temporada_08{
+        display: none;
+    }
+
+    .seccion02_container #temporada_08:target{
+        display: block;
+    }
+
+    #temporada_08{
+        padding: 20px;
+        text-align: center;
+    }
+
+    #temporada_08 h3 {
+        text-decoration: none;
+        color: white;
+        padding: 15px;
+    }
+
+    #temporada_08 img{
+        width: 280px;
+        height: auto;
+    }
+
+    #temporada_08 p{
+        display: block;
+        text-align: start;
+        color: white;
+        font-size: 1em;
+        padding: 5px;
+    }
+
+    .seccion03_container {
+        display: none;
+    }
+
+
+    .seccion03mobile_container{
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+    }
+
+    .seccion03mobile_container h2{
+        color: white;
+        padding: 15px;
+        font-family: 'House_MD';
+    }
+
+    .personajes_row{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+    }
+
+    .personajes_column{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    flex-basis: 100%;
+    flex: 1;
+    }
+    
+    .seccion03mobile_container figure{
+        background-color: #223755;
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+        text-align: center;
+        width: 150px;
+    }
+
+    .seccion03mobile_container img{
+        width: 150px;
+        height: auto;
+        border-radius: 20px;
+        padding: 10px;
+    }
+
+    .personaje_nombre{
+        text-align: center;
+        color: white;
+        font-size: 1em;
+        padding: 5px;
+        background-color: #3A5E89;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+        
+    }
+
+    .personaje_nombre a {
+        color: white;
+        text-decoration: none;
+    }
+
+    .personaje_biografia{
+        color: white;
+        padding-bottom: 10px;
+        padding-left: 10px;
+        padding-right: 10px;
+        font-size: 10px;
+    }
+
+    .personaje_01 {
+        padding: 5px;
+    }
+
+    .personaje_02 {
+        padding: 5px;
+    }
+    
+    .personaje_03 {
+        padding: 5px;
+    }
+
+    .personaje_04 {
+        padding: 5px;
+    }
+
+    .personaje_05 {
+        padding: 5px;
+    }
+    
+    .personaje_06 {
+        padding: 5px;
+    }
+
+    .seccion04_container h2{
+        color: white;
+        padding: 15px;
+        font-family: 'House_MD';
+        text-align: center;
+    }
+    
+    .column-left img{
+        width: 100%;
+        height: auto;
+        padding: 5px;
+    }
+
+    .column-right h3 {
+        font-size: 1.2em;
+        color: white;
+        padding: 5px;
+    }
+
+    .column-right p {
+        display: block;
+        font-size: 13px;
+        color: rgb(184, 184, 184);
+        padding: 5px;
+    }
+
+    hr{
+        height: 0;
+        margin: 15px 0;
+    }
+
+
+    .seccion05_container{
+        padding: 15px;
+    }
+
+    .seccion05_container h2{
+        color: white;
+        padding: 15px;
+        font-family: 'House_MD';
+        text-align: center;
+    }
+
+    .reviews_container {
+        padding: 10px;
+    }
+    .reviews01{
+        display: flex;
+        flex-direction: row;
+        background-color: #223754;
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+
+    }
+
+    .user_img{
+    width: 100px;
+    height: auto;
+    float: left;
+    padding: 15px;
+    }
+
+    .reviews01 h3 {
+        padding: 30px;
+        color: white;
+        float: right;
+    }
+
+    .reviews_text {
+        color: black;
+        background-color: white;
+        font-size: 1em;
+        font-weight: 400;
+        padding: 15px;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+    }
+
+    .reviews02 h3 {
+        padding: 30px;
+        color: white;
+        float: right;
+    }
+
+    .reviews02{
+        display: flex;
+        flex-direction: row;
+        background-color: #223754;
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+
+    }
+
+    .reviews03 h3 {
+        padding: 30px;
+        color: white;
+        float: right;
+    }
+
+    .reviews03{
+        display: flex;
+        flex-direction: row;
+        background-color: #223754;
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+
+    }
+
+    footer {
+        background-color: #223755;
+        display: block;
+        text-align: center;
+
+    }
+
+    footer ul {
+        display: flex;
+        flex-direction: row;
+        list-style: none;
+        justify-content: center;
+    }
+
+    .logo_empresa {
+        justify-content: center;
+        width: 160px;
+        height: auto;
+        padding: 10px;
+    }
+
+    .socials_icon {
+        width: 40px;
+        height: auto;
+        padding: 5px;
+        filter: invert(100%);
+    }
+
+    .datos_alumnos {
+        background-color: #3A5E89;
+        text-align: center;
+        padding: 10px;
+        border-top: #3b414b solid 1px;
+    }
+
+    .datos_alumnos p {
+        color: white;
+        font-weight: bold;
+        font-size: 15px;
+        padding: 4px;
+    }
+}
+
+@media (min-width: 768px) {
+    
+    body{
+        background-color: #142035;
+        font-family: Helvetica, sans-serif;
+    }
+
+    .fade{
+        opacity: 0;
+        transition: 1s;
+    }
+
+    .fade.show{
+        opacity: 1;
+    }
+
+    .navbar_container{
+        display: flex;
+        justify-content: start;
+        padding: 2em;
+        background-color: #223755;
+    }
+
+    .navbar_container figure img{
+        width: 200px;
+        height: auto;
+    }
+
+    .text_block {
+    position: absolute;
+    bottom: -5vh;
+    left: 100vh;
+    font-size: 1.5em;
+    background-color: black ;
+    color: white;
+    padding: 0.5em;
+    }
+
+    .seccion02_container h2{
+        color: white;
+        padding: 15px;
+        font-family: 'House_MD';
+        font-size: 2em;
+    }
+
+    .temporadas_container{
+        display: flex;
+        justify-content: space-around; 
+    }
+
+    .column_01{
+        flex: 1;
+        text-align: center;
+
+    }
+
+   .column_01 ul {
+        padding: 10px;
+    }
+
+    .column_01 ul li{
+        list-style: none;
+        padding: 20px;
+        border: solid 1px;
+        color: white;
+        text-decoration: none;
+        font-size: 1em;
+
+    }
+
+    .column_01 ul li a{
+        font-weight: bold;
+        text-decoration: none;
+        color: white;
+    }
+
+    .column_02{
+        flex: 2;
+        text-align: center;
+    }
+
+    .column_02 img{
+        width: 320px;
+        height: auto;
+    }
+
+    .column_03{
+        flex: 3;
+        text-align: center;
+    }
+
+    .column_03 ul li{
+        position: relative;
+        list-style: none;
+        padding: 20px;
+        border: solid 1px;
+        color: white;
+        text-decoration: none;
+        font-size: 1em;
+        
+    }
+
+    .column_03 ul li a{
+        font-weight: bold;
+        text-decoration: none;
+        color: white;
+    }
+    
+    .seccion02_container #temporada_01{
+        display: none;
+    }
+
+    .seccion02_container #temporada_01:target{
+        display: block;
+    }
+
+    #temporada_01{
+        padding: 20px;
+        text-align: center;
+    }
+
+    #temporada_01 h3 {
+        text-decoration: none;
+        color: white;
+        padding: 15px;
+    }
+
+    #temporada_01 img{
+        width: 450px;
+        height: auto;
+    }
+
+
+    #temporada_01 p{
+        display: block;
+        text-align: start;
+        color: white;
+        font-size: 1em;
+        padding: 5px;
+        width: 28.5em;
+    }
+
+    #temporada_02{
+        padding: 20px;
+        text-align: center;
+    }
+
+    #temporada_02 h3 {
+        text-decoration: none;
+        color: white;
+        padding: 15px;
+    }
+
+    #temporada_02 img{
+        width: 450px;
+        height: auto;
+    }
+
+
+    #temporada_02 p{
+        display: block;
+        text-align: start;
+        color: white;
+        font-size: 1em;
+        padding: 5px;
+        width: 28.5em;
+    }
+
+    #temporada_03{
+        padding: 20px;
+        text-align: center;
+    }
+
+    #temporada_03 h3 {
+        text-decoration: none;
+        color: white;
+        padding: 15px;
+    }
+
+    #temporada_03 img{
+        width: 450px;
+        height: auto;
+    }
+
+
+    #temporada_03 p{
+        display: block;
+        text-align: start;
+        color: white;
+        font-size: 1em;
+        padding: 5px;
+        width: 28.5em;
+    }
+
+    #temporada_04{
+        padding: 20px;
+        text-align: center;
+    }
+
+    #temporada_04 h3 {
+        text-decoration: none;
+        color: white;
+        padding: 15px;
+    }
+
+    #temporada_04 img{
+        width: 450px;
+        height: auto;
+    }
+
+
+    #temporada_04 p{
+        display: block;
+        text-align: start;
+        color: white;
+        font-size: 1em;
+        padding: 5px;
+        width: 28.5em;
+    }
+
+    #temporada_05{
+        padding: 20px;
+        text-align: center;
+    }
+
+    #temporada_05 h3 {
+        text-decoration: none;
+        color: white;
+        padding: 15px;
+    }
+
+    #temporada_05 img{
+        width: 450px;
+        height: auto;
+    }
+
+
+    #temporada_05 p{
+        display: block;
+        text-align: start;
+        color: white;
+        font-size: 1em;
+        padding: 5px;
+        width: 28.5em;
+    }
+
+    #temporada_06{
+        padding: 20px;
+        text-align: center;
+    }
+
+    #temporada_06 h3 {
+        text-decoration: none;
+        color: white;
+        padding: 15px;
+    }
+
+    #temporada_06 img{
+        width: 450px;
+        height: auto;
+    }
+
+
+    #temporada_06 p{
+        display: block;
+        text-align: start;
+        color: white;
+        font-size: 1em;
+        padding: 5px;
+        width: 28.5em;
+    }
+
+    #temporada_07{
+        padding: 20px;
+        text-align: center;
+    }
+
+    #temporada_07 h3 {
+        text-decoration: none;
+        color: white;
+        padding: 15px;
+    }
+
+    #temporada_07 img{
+        width: 450px;
+        height: auto;
+    }
+
+
+    #temporada_07 p{
+        display: block;
+        text-align: start;
+        color: white;
+        font-size: 1em;
+        padding: 5px;
+        width: 28.5em;
+    }
+
+        #temporada_08{
+        padding: 20px;
+        text-align: center;
+    }
+
+    #temporada_08 h3 {
+        text-decoration: none;
+        color: white;
+        padding: 15px;
+    }
+
+    #temporada_08 img{
+        width: 450px;
+        height: auto;
+    }
+
+
+    #temporada_08 p{
+        display: block;
+        text-align: start;
+        color: white;
+        font-size: 1em;
+        padding: 5px;
+        width: 28.5em;
+    }
+
+    .seccion03mobile_container {
+        display: none;
+    }
+
+    .grid {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+    width: 1200px;
+    justify-content: center;
+    position: relative;
+    }
+
+    .title {
+    width: 100%;
+    text-align: center;
+    font-family: 'House_MD';
+    font-size: 2em;
+    color: white;
+    }
+
+    .grid {
+    display: flex;
+    flex-wrap: wrap;
+    width: 1200px;
+    gap: 20px;
+    justify-content: center;
+    }
+
+    .seccion03_container {
+    color: rgb(211, 211, 211);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    }
+
+    .container {
+    width: 350px;
+    height: 500px;
+    perspective: 800px;
+    }
+
+    .container:hover > .card {
+    cursor: pointer;
+    transform: rotateY(180deg);
+    }
+
+    .card {
+    height: 100%;
+    width: 100%;
+    position: relative;
+    transition: transform 1500ms;
+    transform-style: preserve-3d;
+    }
+
+    .front, .back {
+    height: 100%;
+    width: 100%;
+    border-radius: 2rem;
+    box-shadow: 0 0 5px 2px rgba(50, 50, 50, 0.25);
+    position: absolute;
+    backface-visibility: hidden;
+    }
+
+    .front{
+    background-color: #3A5E89;
+    }
+
+    .front img {
+    width: 350px;
+    height: auto;
+    border-top-left-radius: 2rem;
+    border-top-right-radius: 2rem;
+    }
+
+    .front h3 {
+    text-align: center;
+    font-size: 2rem;
+    padding: 45px;
+    }
+
+    .back {
+    background-color: #223755;
+    transform: rotateY(180deg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    }
+
+    .back p {
+    padding: 45px;
+    font-size: 1.2em;
+    display: block;
+    }
+
+    .seccion04_container h2{
+        color: white;
+        padding: 15px;
+        font-family: 'House_MD';
+        text-align: center;
+        font-size: 2em;
+        padding: 20px;
+    }
+    
+    .flex-container {
+      display: inline;
+    }
+
+    .noticias01 {
+        display: flex;
+    }
+
+    .noticias02 {
+        display: flex;
+    }
+
+   .noticias03 {
+        display: flex;
+    }
+
+    .noticias04 {
+        display: flex;
+    }
+
+    .column-left img{
+        width: 450px;
+        height: auto;
+        padding: 20px;
+    }
+
+    .column-left {
+        flex: 1;
+    }
+
+    .column-right {
+        flex: 2;
+        right: 80%;
+        padding: 12px;
+    }
+
+    .column-right h3 {
+        font-size: 1.5em;
+        color: white;
+        padding: 5px;
+    }
+
+    .column-right p {
+        display: block;
+        font-size: 1em;
+        color: rgb(184, 184, 184);
+        padding: 5px;
+    }
+
+    hr{
+        height: 0;
+        margin: 15px 0;
+    }
+
+    .seccion05_container{
+        padding: 15px;
+    }
+
+    .seccion05_container h2{
+        color: white;
+        padding: 15px;
+        font-size: 2em;
+        font-family: 'House_MD';
+        text-align: center;
+    }
+
+    .reviews_container {
+        padding: 10px;
+    }
+    
+    .reviews01{
+        display: flex;
+        flex-direction: row;
+        background-color: #223754;
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+
+    }
+
+    .user_img{
+    width: 100px;
+    height: auto;
+    float: left;
+    padding: 15px;
+    }
+
+    .reviews01 h3 {
+        padding: 30px;
+        color: white;
+        float: right;
+    }
+
+    .reviews_text {
+        color: black;
+        background-color: white;
+        font-size: 1em;
+        font-weight: 400;
+        padding: 15px;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+    }
+
+    .reviews02 h3 {
+        padding: 30px;
+        color: white;
+        float: right;
+    }
+
+    .reviews02{
+        display: flex;
+        flex-direction: row;
+        background-color: #223754;
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+
+    }
+
+    .reviews03 h3 {
+        padding: 30px;
+        color: white;
+        float: right;
+    }
+
+    .reviews03{
+        display: flex;
+        flex-direction: row;
+        background-color: #223754;
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+
+    }
+
+    footer {
+        background-color: #223755;
+        display: block;
+        text-align: center;
+
+    }
+
+    footer ul {
+        display: flex;
+        flex-direction: row;
+        list-style: none;
+        justify-content: center;
+    }
+
+    .logo_empresa {
+        justify-content: center;
+        width: 250px;
+        height: auto;
+        padding: 10px;
+    }
+
+    .socials_icon {
+        width: 55px;
+        height: auto;
+        padding: 5px;
+        filter: invert(100%);
+    }
+
+    .datos_alumnos {
+        background-color: #3A5E89;
+        text-align: center;
+        padding: 10px;
+        border-top: #3b414b solid 1px;
+    }
+
+    .datos_alumnos p {
+        color: white;
+        font-weight: bold;
+        font-size: 1em;
+        padding: 4px;
+    }
+}
+
+@media (min-width: 1024px) {
+
+    body{
+        background-color: #142035;
+        font-family: Helvetica, sans-serif;
+    }
+
+    .fade{
+        opacity: 0;
+        transition: 1s;
+    }
+
+    .fade.show{
+        opacity: 1;
+    }
+
+    .navbar_container{
+        display: flex;
+        justify-content: start;
+        padding: 30px;
+        background-color: #223755;
+    }    
+
+
+    .navbar_container figure img{
+        width: 350px;
+        height: auto;
+        padding-bottom: 20px;
+        padding-top: 20px;
+        padding-left: 20px;
+    }
+    
+    .seccion01_container figure img{
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .seccion02_container{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        padding: 20px;
+    }
+    
+    .seccion02_container h2{
+        color: white;
+        padding: 15px;
+        font-family: 'House_MD';
+        font-size: 5em;
+        padding: 20px;
+    }
+
+    .temporadas_container{
+        display: flex;
+        justify-content: space-around;
+        padding: 20px; 
+    }
+
+    .column_01{
+        flex: 1;
+        text-align: center;
+
+    }
+
+   .column_01 ul {
+        padding: 10px;
+    }
+
+    .column_01 ul li{
+        list-style: none;
+        padding: 40px;
+        border: solid 1px;
+        color: white;
+        text-decoration: none;
+        font-size: 2em;
+
+    }
+
+    .column_01 ul li a{
+        font-weight: bold;
+        text-decoration: none;
+        color: white;
+    }
+
+    .column_02{
+        flex: 2;
+        text-align: center;
+    }
+
+    .column_02 img{
+        width: 640px;
+        height: auto;
+    }
+
+    .column_02 h3 {
+        color: white;
+        font-size: 2em;
+        text-align: center;
+        padding: 10px;
+    }
+
+    .column_03{
+        flex: 3;
+        text-align: center;
+    }
+
+    .column_03 ul li{
+        position: relative;
+        list-style: none;
+        padding: 40px;
+        border: solid 1px;
+        color: white;
+        text-decoration: none;
+        font-size: 2em;
+        
+    }
+
+    .column_03 ul li a{
+        font-weight: bold;
+        text-decoration: none;
+        color: white;
+    }
+ 
+
+    .seccion02_container #temporada_01{
+        display: none;
+        
+    }
+
+    .seccion02_container #temporada_01:target{
+        display: block;
+    }
+
+    #temporada_01{
+        padding: 10px;
+        text-align: center;
+    }
+
+    #temporada_01 h3 {
+        text-decoration: none;
+        color: white;
+        padding: 15px;
+        font-size: 2.5em;
+    }
+
+    #temporada_01 img{
+        width: 800px;
+        height: auto;
+    }
+
+
+    #temporada_01 p {
+        display: block;
+        text-align: start;
+        color: white;
+        font-size: 1em;
+        padding: 10px;
+        width: 50em;   
+    }
+
+    .seccion02_container #temporada_02{
+        display: none;
+    }
+
+    .seccion02_container #temporada_02:target{
+        display: block;
+    }
+
+    #temporada_02{
+        padding: 10px;
+        text-align: center;
+    }
+
+    #temporada_02 h3 {
+        text-decoration: none;
+        color: white;
+        padding: 15px;
+        font-size: 2.5em;
+    }
+
+    #temporada_02 img{
+        width: 800px;
+        height: auto;
+    }
+
+
+    #temporada_02 p {
+        display: block;
+        text-align: start;
+        color: white;
+        font-size: 1em;
+        padding: 10px;
+        width: 50em;   
+    }
+
+    .seccion02_container #temporada_03{
+        display: none;
+    }
+
+    .seccion02_container #temporada_03:target{
+        display: block;
+    }
+
+    #temporada_03{
+        padding: 10px;
+        text-align: center;
+    }
+
+    #temporada_03 h3 {
+        text-decoration: none;
+        color: white;
+        padding: 15px;
+        font-size: 2.5em;
+    }
+
+    #temporada_03 img{
+        width: 800px;
+        height: auto;
+    }
+
+
+    #temporada_03 p {
+        display: block;
+        text-align: start;
+        color: white;
+        font-size: 1em;
+        padding: 10px;
+        width: 50em;   
+    }
+
+    .seccion02_container #temporada_04{
+        display: none;
+    }
+
+    .seccion02_container #temporada_04:target{
+        display: block;
+    }
+
+    #temporada_04{
+        padding: 10px;
+        text-align: center;
+    }
+
+    #temporada_04 h3 {
+        text-decoration: none;
+        color: white;
+        padding: 15px;
+        font-size: 2.5em;
+    }
+
+    #temporada_04 img{
+        width: 800px;
+        height: auto;
+    }
+
+
+    #temporada_04 p {
+        display: block;
+        text-align: start;
+        color: white;
+        font-size: 1em;
+        padding: 10px;
+        width: 50em;   
+    }
+
+    .seccion02_container #temporada_05{
+        display: none;
+    }
+
+    .seccion02_container #temporada_05:target{
+        display: block;
+    }
+
+    #temporada_05{
+        padding: 10px;
+        text-align: center;
+    }
+
+    #temporada_05 h3 {
+        text-decoration: none;
+        color: white;
+        padding: 15px;
+        font-size: 2.5em;
+    }
+
+    #temporada_05 img{
+        width: 800px;
+        height: auto;
+    }
+
+
+    #temporada_05 p {
+        display: block;
+        text-align: start;
+        color: white;
+        font-size: 1em;
+        padding: 10px;
+        width: 50em;   
+    }
+
+    .seccion02_container #temporada_06{
+        display: none;
+    }
+
+    .seccion02_container #temporada_06:target{
+        display: block;
+    }
+
+    #temporada_06{
+        padding: 10px;
+        text-align: center;
+    }
+
+    #temporada_06 h3 {
+        text-decoration: none;
+        color: white;
+        padding: 15px;
+        font-size: 2.5em;
+    }
+
+    #temporada_06 img{
+        width: 800px;
+        height: auto;
+    }
+
+
+    #temporada_06 p {
+        display: block;
+        text-align: start;
+        color: white;
+        font-size: 1em;
+        padding: 10px;
+        width: 50em;   
+    }
+
+    .seccion02_container #temporada_07{
+        display: none;
+    }
+
+    .seccion02_container #temporada_07:target{
+        display: block;
+    }
+
+    #temporada_07{
+        padding: 10px;
+        text-align: center;
+    }
+
+    #temporada_07 h3 {
+        text-decoration: none;
+        color: white;
+        padding: 15px;
+        font-size: 2.5em;
+    }
+
+    #temporada_07 img{
+        width: 800px;
+        height: auto;
+    }
+
+
+    #temporada_07 p {
+        display: block;
+        text-align: start;
+        color: white;
+        font-size: 1em;
+        padding: 10px;
+        width: 50em;   
+    }
+
+
+    .seccion02_container #temporada_08{
+        display: none;
+    }
+
+    .seccion02_container #temporada_08:target{
+        display: block;
+    }
+
+    #temporada_08{
+        padding: 10px;
+        text-align: center;
+    }
+
+    #temporada_08 h3 {
+        text-decoration: none;
+        color: white;
+        padding: 15px;
+        font-size: 2.5em;
+    }
+
+    #temporada_08 img{
+        width: 800px;
+        height: auto;
+    }
+
+
+    #temporada_08 p {
+        display: block;
+        text-align: start;
+        color: white;
+        font-size: 1em;
+        padding: 10px;
+        width: 50em;   
+    }
+
+    .seccion03mobile_container {
+        display: none;
+    }
+
+    .grid {
+    display: flex;
+    flex-wrap: wrap;
+    width: 1200px;
+    gap: 20px;
+    justify-content: center;
+    position: relative;
+    }
+
+    .title {
+    width: 100%;
+    text-align: center;
+    font-family: 'House_MD';
+    font-size: 70px;
+    color: white;
+    padding: 20px;
+    }
+
+    .grid {
+    display: flex;
+    flex-wrap: wrap;
+    width: 1200px;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+    }
+
+    .seccion03_container {
+    color: rgb(211, 211, 211);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    }
+
+    .container {
+    width: 350px;
+    height: 500px;
+    perspective: 800px;
+    }
+
+    .container:hover > .card {
+    cursor: pointer;
+    transform: rotateY(180deg);
+    }
+
+    .card {
+    height: 100%;
+    width: 100%;
+    position: relative;
+    transition: transform 1500ms;
+    transform-style: preserve-3d;
+    }
+
+    .front, .back {
+    height: 100%;
+    width: 100%;
+    border-radius: 2rem;
+    box-shadow: 0 0 5px 2px rgba(50, 50, 50, 0.25);
+    position: absolute;
+    backface-visibility: hidden;
+    }
+
+    .front{
+    background-color: #3A5E89;
+    }
+
+    .front img {
+    width: 350px;
+    height: auto;
+    border-top-left-radius: 2rem;
+    border-top-right-radius: 2rem;
+    }
+
+    .front h3 {
+    text-align: center;
+    font-size: 2rem;
+    padding: 45px;
+    }
+
+    .back {
+    background-color: #223755;
+    transform: rotateY(180deg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    }
+
+    .back p {
+    padding: 45px;
+    font-size: 25px;
+    display: block;
+    }
+
+    .seccion04_container h2{
+        color: white;
+        padding: 15px;
+        font-family: 'House_MD';
+        text-align: center;
+        font-size: 5em;
+        padding: 30px;
+    }
+    
+    .flex-container {
+      display: inline;
+    }
+
+    .noticias01 {
+        display: flex;
+    }
+
+    .noticias02 {
+        display: flex;
+    }
+
+   .noticias03 {
+        display: flex;
+    }
+
+    .noticias04 {
+        display: flex;
+    }
+
+    .column-left img{
+        width: 95%;
+        height: auto;
+        padding: 5px;
+        margin-left: 35px;
+    }
+
+    .column-left {
+        flex: 1;
+    }
+
+    .column-right {
+        flex: 2;
+        right: 80%;
+    }
+
+    .column-right h3 {
+        font-size: 2em;
+        color: white;
+        padding: 5px;
+    }
+
+    .column-right p {
+        display: block;
+        font-size: 1.5em;
+        color: rgb(184, 184, 184);
+        padding: 5px;
+    }
+
+    hr{
+        height: 0;
+        margin: 15px 0;
+    }
+
+    .seccion05_container{
+        padding: 65px;
+    }
+
+    .seccion05_container h2{
+        color: white;
+        padding: 15px;
+        font-family: 'House_MD';
+        text-align: center;
+        font-size: 5em;
+        padding: 20px;
+    }
+
+    .reviews_container {
+        padding: 10px;
+    }
+    .reviews01{
+        display: flex;
+        flex-direction: row;
+        background-color: #223754;
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px; 
+    }
+
+    .user_img{
+    width: 135px;
+    height: auto;
+    float: left;
+    padding: 20px;
+    }
+
+    .reviews01 h3 {
+        font-size: 3em;
+        padding: 30px;
+        color: white;
+        float: right;
+    }
+
+    .reviews_text {
+        color: black;
+        background-color: white;
+        font-size: 1em;
+        font-weight: 500;
+        padding: 15px;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+    }
+
+    .reviews02 h3 {
+        padding: 30px;
+        color: white;
+        float: right;
+        font-size: 3em;
+    }
+
+    .reviews02{
+        display: flex;
+        flex-direction: row;
+        background-color: #223754;
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+
+    }
+
+    .reviews03 h3 {
+        padding: 30px;
+        color: white;
+        float: right;
+        font-size: 3em;
+    }
+
+    .reviews03{
+        display: flex;
+        flex-direction: row;
+        background-color: #223754;
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+
+    }
+
+    footer {
+        background-color: #223755;
+        display: block;
+        text-align: center;
+    }
+
+    footer ul {
+        display: flex;
+        flex-direction: row;
+        list-style: none;
+        justify-content: center;
+    }
+
+    .logo_empresa {
+        width: 500px;
+        height: auto;
+        padding: 20px;
+    }
+
+    .socials_icon {
+        width: 80px;
+        height: auto;
+        padding: 5px;
+        filter: invert(100%);
+        margin-bottom: 50px;
+    }
+
+    .datos_alumnos {
+        background-color: #3A5E89;
+        text-align: center;
+        padding: 10px;
+        border-top: #3b414b solid 1px;
+    }
+
+    .datos_alumnos p {
+        color: white;
+        font-weight: bold;
+        font-size: 15px;
+        padding: 4px;
+    }
+    
+ }
+
